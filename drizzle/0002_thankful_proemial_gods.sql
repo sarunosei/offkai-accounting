@@ -1,0 +1,1 @@
+ALTER TABLE `events` ADD `nickname` text DEFAULT '幹事' NOT NULL;

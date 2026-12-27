@@ -1,0 +1,1 @@
+ALTER TABLE `participants` ADD `method_selected_at` text;
